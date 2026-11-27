@@ -1,0 +1,85 @@
+{
+    "schemaVersion": "5.0.0",
+    "data": {
+        "source": {
+            "actionType": "informationUpdate",
+            "reference": "9001-TTRO-2026-0001",
+            "section": "Article 1",
+            "troName": "The Islington (Temporary Prohibition of Traffic) (Cowper Street Crane Operations) Order 2026",
+            "statementDescription": "Temporary road closure on Cowper Street to facilitate crane operations.",
+            "traCreator": 9001,
+            "currentTraOwner": 9001,
+            "traAffected": [
+                9001
+            ],
+            "provision": [
+                {
+                    "actionType": "informationUpdate",
+                    "orderReportingPoint": "troOnRoadActiveStatus",
+                    "reference": "9001-PROV-0001",
+                    "provisionDescription": "Temporary prohibition of traffic on Cowper Street for crane operations.",
+                    "expectedOccupancyDuration": "P2D",
+                    "actualStartOrStop": [
+                        {
+                            "eventType": "start",
+                            "eventAt": "2026-10-03T08:00:00"
+                        }
+                    ],
+                    "regulatedPlace": [
+                        {
+                            "description": "Cowper Street, between its junctions with Tabernacle Street",
+                            "type": "regulationLocation",
+                            "bywayType": "road",
+                            "concession": false,
+                            "assignment": false,
+                            "tramcar": false,
+                            "busRoute": false,
+                            "linearGeometry": {
+                                "version": 1,
+                                "representation": "linear",
+                                "direction": "bidirectional",
+                                "lateralPosition": "centreline",
+                                "linestring": "SRID=27700;LINESTRING(532945 182195,532930 182145,532915 182090)",
+                                "externalReference": [
+                                    {
+                                        "lastUpdateDate": "2026-01-01T00:00:00Z",
+                                        "uniqueStreetReferenceNumber": [
+                                            {
+                                                "usrn": 21604617,
+                                                "nsgStreetName": "Cowper Street"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        }
+                    ],
+                    "regulation": {
+                        "regulationType": "miscRoadClosure",
+                        "isDynamic": false,
+                        "timeZone": "Europe/London",
+                        "condition": {
+                            "timeValidity": {
+                                "start": "2026-10-03T00:00:00",
+                                "end": "2026-10-11T23:59:59",
+                                "isPlaceholderTro": false,
+                                "validPeriod": [
+                                    {
+                                        "periodName": "Primary works window",
+                                        "startOfPeriod": "2026-10-03T00:00:00",
+                                        "endOfPeriod": "2026-10-04T23:59:59"
+                                    },
+                                    {
+                                        "periodName": "Backup works window",
+                                        "startOfPeriod": "2026-10-10T00:00:00",
+                                        "endOfPeriod": "2026-10-11T23:59:59"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}
