@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "4.0.0",
+  "data": {
+    "source": {
+      "actionType": "new",
+      "currentTraOwner": 4235,
+      "madeDate": "2013-07-11",
+      "comingIntoForceDate": "2013-07-11",
+      "provision": [
+        {
+          "actionType": "new",
+          "comingIntoForceDate": "2013-07-11",
+          "orderReportingPoint": "permanentNoticeOfMaking",
+          "provisionDescription": "No Stopping Except Electric Vehicles",
+          "reference": "2449-S(1)",
+          "regulatedPlace": [
+            {
+              "description": "Edward Street, Stockport Central",
+              "concession": false,
+              "assignment": false,
+              "tramcar": false,
+              "busRoute": true,
+              "bywayType": "road",
+              "type": "regulationLocation",
+              "linearGeometry": {
+                "direction": "bidirectional",
+                "externalReference": [
+                  {
+                    "lastUpdateDate": "2013-06-11T00:00:00",
+                    "uniqueStreetReferenceNumber": [
+                      {
+                        "usrn": 38101814
+                      }
+                    ]
+                  }
+                ],
+                "lateralPosition": "onKerb",
+                "linestring": "SRID=27700;LINESTRING(389678.29676591995 389928.5120017412,389675.6567089536 389926.9946138421,389671.34960041475 389924.5190784804,389670.09623273497 389923.7986982104,389667.8725314522 389922.44377511274,389667.7180447757 389922.35763708706)",
+                "representation": "linear",
+                "version": 1
+              }
+            }
+          ],
+          "regulation": {
+            "conditionSet": {
+              "operator": "and",
+              "conditions": [
+                {
+                  "negate": false,
+                  "timeValidity": {
+                    "start": "2013-07-11T00:00:00",
+                    "isPlaceholderTro": false
+                  }
+                },
+                {
+                  "negate": true,
+                  "vehicleCharacteristics": {
+                    "fuelType": [
+                      "electric"
+                    ]
+                  }
+                }
+              ]
+            },
+            "generalRegulation": {
+              "regulationType": "kerbsideNoStopping"
+            },
+            "isDynamic": false,
+            "timeZone": "Europe/London"
+          }
+        }
+      ],
+      "reference": "2449-S",
+      "section": "All sections",
+      "traAffected": [
+        4235
+      ],
+      "traCreator": 4235,
+      "troName": "The Metropolitan Borough Council of Stockport (Edward Street, Stockport Central) (No Stopping Except Electric Vehicles) Order 2013",
+      "statementDescription": "No Stopping Except Electric Vehicles"
+    }
+  }
+}
